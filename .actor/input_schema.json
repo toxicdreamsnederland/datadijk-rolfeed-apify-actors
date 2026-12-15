@@ -1,0 +1,28 @@
+{
+  "title": "Datadijk & Rolfeed Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Dataset Mode",
+      "type": "string",
+      "enum": ["rdw", "pdok_bag", "power_prices", "rolfeed_ats"],
+      "default": "pdok_bag",
+      "description": "Select which zero-proxy EU open-data or public ATS JSON feed to query."
+    },
+    "items": {
+      "title": "Input Queries (plates, addresses, or board objects)",
+      "type": "array",
+      "description": "Up to 100 license plates (rdw), addresses (pdok_bag), or ATS boards [{ats:'greenhouse',slug:'stripe'}].",
+      "editor": "json",
+      "default": ["Damrak 1 Amsterdam"]
+    },
+    "date": {
+      "title": "ISO Date (for power_prices mode)",
+      "type": "string",
+      "description": "YYYY-MM-DD",
+      "editor": "textfield"
+    }
+  },
+  "required": ["mode"]
+}
