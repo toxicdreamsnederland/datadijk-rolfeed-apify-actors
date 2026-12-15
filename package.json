@@ -1,0 +1,13 @@
+{
+  "name": "datadijk-rolfeed-apify-suite",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-proxy, zero-PII Pay-Per-Event Apify Actors for EU Open Data (RDW, PDOK BAG, EPEX Power) & Public ATS JSON Boards (Greenhouse/Lever/Ashby).",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  }
+}
