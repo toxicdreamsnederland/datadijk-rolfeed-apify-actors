@@ -1,0 +1,9 @@
+{
+  "actorSpecification": 1,
+  "name": "datadijk-eu-open-data-suite",
+  "title": "Datadijk — EU Open Data & Public ATS JSON Suite (RDW, PDOK BAG, EPEX Power, ATS)",
+  "description": "Zero-proxy, zero-PII Pay-Per-Event Apify Actor suite delivering clean normalized JSON for Dutch RDW vehicles, PDOK BAG addresses, EPEX day-ahead power prices, and public Greenhouse/Lever/Ashby job boards.",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "dockerfile": "./Dockerfile"
+}
